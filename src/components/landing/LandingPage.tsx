@@ -67,10 +67,10 @@ export function LandingPage() {
   ];
 
   const stats = [
-    { icon: TrendingUp, value: "50K+", key: "stat_users" },
-    { icon: FileText, value: "120K+", key: "stat_cvs" },
+    { icon: TrendingUp, value: "3", key: "stat_users" },
+    { icon: FileText, value: "8", key: "stat_cvs" },
     { icon: LayoutTemplate, value: "20+", key: "stat_templates" },
-    { icon: Star, value: "92", key: "stat_score" },
+    { icon: Star, value: "RTL", key: "stat_score" },
   ];
 
   const heroFront = TEMPLATES.find((x) => x.id === "executive")!;
@@ -78,7 +78,7 @@ export function LandingPage() {
 
   const testimonials = ["t1", "t2", "t3"];
 
-  const companies = ["Google", "Microsoft", "Amazon", "Meta", "Apple", "Stripe", "Spotify", "Nvidia"];
+  const companies = ["Engineering", "Design", "Marketing", "Data", "Sales", "Finance", "Product", "Healthcare"];
 
   const featureMenu = [
     { icon: Wand2, name: "AI Writer", desc: "Generate & rewrite with AI", href: "#ai" },
